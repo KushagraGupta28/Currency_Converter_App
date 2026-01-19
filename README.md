@@ -1,4 +1,4 @@
-# curreny_converter
+# Curreny_Converter
 
 A new Flutter project.
 
